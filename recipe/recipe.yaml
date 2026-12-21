@@ -46,7 +46,6 @@ tests:
         - tests/
     requirements:
       run:
-        - python ${{ python_min }}.*
         - git
         - pytest
         - psutil
