@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.38.2"
+  version: "2.39.0"
   extra_test_args:
     # TODO: why does it fail?
     - "--deselect tests/test_freeimage.py::test_exr_write"
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/i/imageio/imageio-${{ version }}.tar.gz
-  sha256: 62e338ea5c19a5547521b3b590a8a9ed1177e5d6c3fd1df076029053eacc73ca
+  sha256: 964de3ec7f562f43f5bce8f8240da1bfca0b0d20f37883f2fe0fe10317ccf8c1
 
 build:
   number: 0
@@ -32,7 +32,7 @@ requirements:
     - python >=${{ python_min }}
     - numpy
     - pillow >=8.3.2
-
+    - packaging
 tests:
   - python:
       imports:
